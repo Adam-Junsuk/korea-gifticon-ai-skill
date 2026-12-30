@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": ["Read(~/.giftishow-box/**)", "Edit(~/.giftishow-box/**)"]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyRead": ["~/.giftishow-box"],
+      "denyWrite": ["~/.giftishow-box"],
+      "allowWrite": ["~/.giftishow-desk"]
+    }
+  }
+}

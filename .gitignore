@@ -1,0 +1,6 @@
+.env
+.gift/
+*.csv
+!box/examples/*.csv
+__pycache__/
+.DS_Store
